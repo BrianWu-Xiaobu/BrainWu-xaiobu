@@ -10,7 +10,7 @@
 
 ## ⭐ Featured projects
 
-我用原型探索 AI 如何辅助企业尽调，也做了管理原创角色和安排日常训练的工具。
+从用户需求出发，结合交互设计与工程实践打造的产品和工具。
 
 <table>
   <tr>
@@ -37,7 +37,7 @@
 
 ## ✍ Writing
 
-我从产品经理的视角拆解办公 Agent，分享减少 AI 幻觉的方法和企业落地 AI 时遇到的难题。
+从产品经理的视角，探讨 AI 能解决哪些问题、又有哪些局限。
 
 - [什么是 AI 幻觉，平时如何规避？](https://mp.weixin.qq.com/s/TZHO6lj3nZltxPkEE9pqjA)
 - [万字拆解办公Agent｜商汤小浣熊](https://mp.weixin.qq.com/s/EfR_m5yNMhTl-1ouz1ETGQ)
@@ -46,7 +46,7 @@
 
 ## 🧩 Skills
 
-我用 Figma 设计交互，用 React 和 TypeScript 把设计做成可以上手体验的产品。
+分享从验证想法到交付产品所用的工具、方法和工作流。
 
 <table>
   <tr>
@@ -83,13 +83,13 @@
 
 ## 🎬 Videos
 
-我会用视频演示产品，分享从草图到交互原型的过程。
+用视频展示产品如何使用，讲解背后的设计取舍。
 
 ---
 
 ## 📚 Resources
 
-我挑选了几个项目中的关键代码和迭代记录，方便你对照设计思路和具体实现。
+整理可供学习和复用的产品设计与开发资料。
 
 - [BOKI AI · 工作台源码](https://github.com/BrainWu-xaiobu/boki_ai_workbench/blob/main/dist/workspace.html) — 查看资料提交表单和示例报告的交互实现。
 - [OCverse · 设计迭代记录](https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/changes.md) — 了解角色档案和灵感画布的设计变化。
