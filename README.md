@@ -10,6 +10,8 @@
 
 ## ⭐ Featured projects
 
+我用原型探索 AI 如何辅助企业尽调，也做了管理原创角色和安排日常训练的工具。
+
 > [查看全部仓库 →](https://github.com/BrainWu-xaiobu?tab=repositories)
 
 <table>
@@ -45,12 +47,16 @@
 
 ## ✍ Writing
 
+我从产品经理的视角拆解办公 Agent，分享减少 AI 幻觉的方法和企业落地 AI 时遇到的难题。
+
 - [什么是 AI 幻觉，平时如何规避？](https://mp.weixin.qq.com/s/TZHO6lj3nZltxPkEE9pqjA)
 - [万字拆解办公Agent｜商汤小浣熊](https://mp.weixin.qq.com/s/EfR_m5yNMhTl-1ouz1ETGQ)
 - [企业 AI 落地FDE的真实卡点与思考（上篇）](https://mp.weixin.qq.com/s/ATzjgqw5ZdyypsrK-TCaFg)
 - [企业 AI 落地 FDE的真实卡点和思考（下篇）](https://mp.weixin.qq.com/s/2GslBnu_jQduR7iaTBtP8w)
 
 ## 🧩 Skills
+
+我用 Figma 设计交互，用 React 和 TypeScript 把设计做成可以上手体验的产品。
 
 **🧰 常用工具**
 
@@ -70,6 +76,8 @@
 ---
 
 ## 📚 Resources
+
+我挑选了几个项目中的关键代码和迭代记录，方便你对照设计思路和具体实现。
 
 - [BOKI AI · 工作台源码](https://github.com/BrainWu-xaiobu/boki_ai_workbench/blob/main/dist/workspace.html) — 查看资料提交表单和示例报告的交互实现。
 - [OCverse · 设计迭代记录](https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/changes.md) — 了解角色档案和灵感画布的设计变化。
