@@ -12,20 +12,20 @@
 
 <table>
   <tr>
-    <th align="center" width="22%">项目</th>
-    <th align="center" width="78%">做什么</th>
+    <th align="center" width="145">项目</th>
+    <th align="center" width="515">做什么</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">BOKI AI</a></td>
-    <td>帮融资顾问核对企业资料，整理访谈前的追问清单。当前为交互原型，暂未接入文件上传和 AI 分析。<a href="https://github.com/BrainWu-xaiobu/BrainWu-xaiobu/blob/main/assets/report.png">示例报告</a></td>
+    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">BOKI&nbsp;AI</a></td>
+    <td>企业尽调与访谈准备原型</td>
   </tr>
   <tr>
     <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web#readme">OCverse</a></td>
-    <td>在桌面端整理原创角色不同时期的立绘、服装和故事，挑出约稿时要发给画师的参考资料。<a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/images/collection.jpg">界面预览</a></td>
+    <td>整理原创角色的立绘和故事</td>
   </tr>
   <tr>
     <td><a href="https://github.com/BrainWu-xaiobu/apex#readme">Apex</a></td>
-    <td>按训练基础和目标生成每日计划，当天刷新仍能找回默认计划，个人资料只保存在本机浏览器。<a href="https://brainwu-xaiobu.github.io/apex/">在线体验</a></td>
+    <td>按目标生成每日训练计划</td>
   </tr>
 </table>
 
@@ -45,41 +45,6 @@
 
 
 ## 🧩 Skills
-
-分享从验证想法到交付产品所用的工具、方法和工作流。
-
-<table>
-  <tr>
-    <th align="center" width="22%">常用工具</th>
-    <th align="center" width="78%">做什么</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">Figma</a></td>
-    <td>设计 BOKI AI 的页面布局和交互原型，梳理从提交资料到查看报告的操作流程。</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/src/IdeaBoard.jsx">React</a></td>
-    <td>搭建 OCverse 的灵感画布，让创作者把图片和文字放在一起整理角色设定。</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/src/types/exercise.ts">TypeScript</a></td>
-    <td>定义 Apex 的训练动作数据结构，检查动作类型、器械和强度等信息。</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/vite.config.ts">Vite</a></td>
-    <td>在本地预览 Apex 的页面改动，构建可部署到 GitHub Pages 的静态网站。</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/src/lib/plan.test.ts">Vitest</a></td>
-    <td>测试 Apex 的训练编排规则，检查动作是否重复、同一天的默认计划是否一致。</td>
-  </tr>
-  <tr>
-    <td><a href="https://cli.github.com/">GitHub CLI</a></td>
-    <td>在终端查看项目仓库、核对提交记录，更新这个 GitHub 主页。</td>
-  </tr>
-</table>
-
-**Agent Skills** · 我会在这里分享自己编写的 Skills，附上使用方法和输入输出示例。
 
 
 
