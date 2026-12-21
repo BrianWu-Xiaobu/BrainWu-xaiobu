@@ -4,9 +4,7 @@
 
 我是小布，现在是一名 **AI 产品经理（AI PM）**，之前是一名 **交互设计师**。
 
-[关于我](#about-me) · ⭐ [项目](#-featured-projects) · ✍ [文章](#-writing) · 🧩 [Skills](#-skills) · 🎬 [视频](#-videos) · 📚 [资源](#-resources)
 
----
 
 ## ⭐ Featured projects
 
@@ -33,7 +31,7 @@
 
 [查看全部仓库 →](https://github.com/BrainWu-xaiobu?tab=repositories)
 
----
+
 
 ## ✍ Writing
 
@@ -43,6 +41,8 @@
 - [万字拆解办公Agent｜商汤小浣熊](https://mp.weixin.qq.com/s/EfR_m5yNMhTl-1ouz1ETGQ)
 - [企业 AI 落地FDE的真实卡点与思考（上篇）](https://mp.weixin.qq.com/s/ATzjgqw5ZdyypsrK-TCaFg)
 - [企业 AI 落地 FDE的真实卡点和思考（下篇）](https://mp.weixin.qq.com/s/2GslBnu_jQduR7iaTBtP8w)
+
+
 
 ## 🧩 Skills
 
@@ -81,11 +81,14 @@
 
 **Agent Skills** · 我会在这里分享自己编写的 Skills，附上使用方法和输入输出示例。
 
+
+
 ## 🎬 Videos
 
 用视频展示产品如何使用，讲解背后的设计取舍。
 
----
+
+
 
 ## 📚 Resources
 
