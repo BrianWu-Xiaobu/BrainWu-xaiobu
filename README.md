@@ -45,7 +45,10 @@
 
 ## ✍ Writing
 
-我会在这里记录 AI 产品实验，分享试过的方案和改变我判断的结果。
+- [什么是 AI 幻觉，平时如何规避？](https://mp.weixin.qq.com/s/TZHO6lj3nZltxPkEE9pqjA)
+- [万字拆解办公Agent｜商汤小浣熊](https://mp.weixin.qq.com/s/EfR_m5yNMhTl-1ouz1ETGQ)
+- [企业 AI 落地FDE的真实卡点与思考（上篇）](https://mp.weixin.qq.com/s/ATzjgqw5ZdyypsrK-TCaFg)
+- [企业 AI 落地 FDE的真实卡点和思考（下篇）](https://mp.weixin.qq.com/s/2GslBnu_jQduR7iaTBtP8w)
 
 ## 🧩 Skills
 
