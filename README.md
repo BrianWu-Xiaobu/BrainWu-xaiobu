@@ -12,36 +12,26 @@
 
 我用原型探索 AI 如何辅助企业尽调，也做了管理原创角色和安排日常训练的工具。
 
-> [查看全部仓库 →](https://github.com/BrainWu-xaiobu?tab=repositories)
-
 <table>
   <tr>
-    <th align="left" width="20%">项目</th>
-    <th align="left" width="56%">做什么</th>
-    <th align="center" width="15%">最近更新</th>
-    <th align="center" width="9%">Star</th>
-  </tr>
-  <tr><td colspan="4"><b>🔎 AI 应用 · 企业尽调</b></td></tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme"><b>BOKI AI</b></a><br><sub>交互原型</sub></td>
-    <td>帮助融资顾问在访谈前核对企业资料，整理待核实事项和追问清单。暂未接入文件上传和 AI 分析。 <a href="https://github.com/BrainWu-xaiobu/BrainWu-xaiobu/blob/main/assets/report.png">示例报告 →</a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/boki_ai_workbench?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="BOKI AI 最近更新"></a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/boki_ai_workbench?style=flat-square&amp;label=%E2%98%85" alt="BOKI AI Star 数"></a></td>
-  </tr>
-  <tr><td colspan="4"><b>🛠️ 独立产品 · 创作与生活</b></td></tr>
-  <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web#readme"><b>OCverse</b></a><br><sub>桌面版</sub></td>
-    <td>为原创角色整理不同时期的立绘、服装参考和故事。约稿时，可以挑出需要的内容分享给画师。 <a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/images/collection.jpg">界面预览 →</a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/ocverse-web/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/ocverse-web?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="OCverse 最近更新"></a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/ocverse-web"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/ocverse-web?style=flat-square&amp;label=%E2%98%85" alt="OCverse Star 数"></a></td>
+    <th align="center" width="22%">项目</th>
+    <th align="center" width="78%">做什么</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/BrainWu-xaiobu/apex#readme"><b>Apex</b></a><br><sub>已上线</sub></td>
-    <td>根据训练基础和目标编排每日训练。当天刷新页面也能找回默认计划，个人资料只保存在本机浏览器。 <a href="https://brainwu-xaiobu.github.io/apex/">在线体验 →</a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/apex/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/apex?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="Apex 最近更新"></a></td>
-    <td align="center"><a href="https://github.com/BrainWu-xaiobu/apex"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/apex?style=flat-square&amp;label=%E2%98%85" alt="Apex Star 数"></a></td>
+    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">BOKI AI</a></td>
+    <td>帮融资顾问核对企业资料，整理访谈前的追问清单。当前为交互原型，暂未接入文件上传和 AI 分析。<a href="https://github.com/BrainWu-xaiobu/BrainWu-xaiobu/blob/main/assets/report.png">示例报告</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web#readme">OCverse</a></td>
+    <td>在桌面端整理原创角色不同时期的立绘、服装和故事，挑出约稿时要发给画师的参考资料。<a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/images/collection.jpg">界面预览</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/apex#readme">Apex</a></td>
+    <td>按训练基础和目标生成每日计划，当天刷新仍能找回默认计划，个人资料只保存在本机浏览器。<a href="https://brainwu-xaiobu.github.io/apex/">在线体验</a></td>
   </tr>
 </table>
+
+[查看全部仓库 →](https://github.com/BrainWu-xaiobu?tab=repositories)
 
 ---
 
@@ -58,14 +48,36 @@
 
 我用 Figma 设计交互，用 React 和 TypeScript 把设计做成可以上手体验的产品。
 
-**🧰 常用工具**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-527A24?style=flat-square&logo=vitest&logoColor=white)
-![GitHub CLI](https://img.shields.io/badge/GitHub%20CLI-24292F?style=flat-square&logo=github&logoColor=white)
+<table>
+  <tr>
+    <th align="center" width="22%">常用工具</th>
+    <th align="center" width="78%">做什么</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">Figma</a></td>
+    <td>设计 BOKI AI 的页面布局和交互原型，梳理从提交资料到查看报告的操作流程。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/src/IdeaBoard.jsx">React</a></td>
+    <td>搭建 OCverse 的灵感画布，让创作者把图片和文字放在一起整理角色设定。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/src/types/exercise.ts">TypeScript</a></td>
+    <td>定义 Apex 的训练动作数据结构，检查动作类型、器械和强度等信息。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/vite.config.ts">Vite</a></td>
+    <td>在本地预览 Apex 的页面改动，构建可部署到 GitHub Pages 的静态网站。</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/apex/blob/main/src/lib/plan.test.ts">Vitest</a></td>
+    <td>测试 Apex 的训练编排规则，检查动作是否重复、同一天的默认计划是否一致。</td>
+  </tr>
+  <tr>
+    <td><a href="https://cli.github.com/">GitHub CLI</a></td>
+    <td>在终端查看项目仓库、核对提交记录，更新这个 GitHub 主页。</td>
+  </tr>
+</table>
 
 **Agent Skills** · 我会在这里分享自己编写的 Skills，附上使用方法和输入输出示例。
 
