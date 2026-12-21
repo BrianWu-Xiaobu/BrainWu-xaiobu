@@ -17,15 +17,15 @@
   </tr>
   <tr>
     <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme">BOKI&nbsp;AI</a></td>
-    <td>企业尽调与访谈准备原型</td>
+    <td>面向融资顾问的尽调原型。核对企业资料，梳理访谈问题。</td>
   </tr>
   <tr>
     <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web#readme">OCverse</a></td>
-    <td>整理原创角色的立绘和故事</td>
+    <td>为原创角色建立档案。约稿时可挑选立绘和故事分享给画师。</td>
   </tr>
   <tr>
     <td><a href="https://github.com/BrainWu-xaiobu/apex#readme">Apex</a></td>
-    <td>按目标生成每日训练计划</td>
+    <td>按训练基础和目标生成每日计划。当天刷新不变，也能一键换组。</td>
   </tr>
 </table>
 
