@@ -1,14 +1,8 @@
 # Hi, I'm 小布 👋
 
-[![小布的产品工作台，点击查看 BOKI AI、OCverse 和 Apex](./assets/xiaobu-terminal.svg)](#-featured-projects)
-
-<p align="center"><sub>点击终端，查看精选项目 ↓</sub></p>
-
 ## About Me
 
 我是小布，现在是一名 **AI 产品经理（AI PM）**，之前是一名 **交互设计师**。
-
-我最近在研究 AI 如何辅助企业尽调，尤其关注顾问怎样核对 AI 给出的判断。
 
 [关于我](#about-me) · ⭐ [项目](#-featured-projects) · ✍ [文章](#-writing) · 🧩 [Skills](#-skills) · 🎬 [视频](#-videos) · 📚 [资源](#-resources)
 
