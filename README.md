@@ -1,4 +1,4 @@
-# Hi, I'm 小布 👋
+# Hi, I'm Brian（小布） 👋
 
 ## About Me
 
