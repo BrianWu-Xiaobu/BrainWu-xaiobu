@@ -10,18 +10,36 @@
 
 ## ⭐ Featured projects
 
-🔎 [**BOKI AI**](https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme) · 企业预调工作台<br>
-当财报收入和银行入账对不上时，融资顾问需要先核对统计口径，再决定访谈时问什么。<br>
-我把核查依据、待核实事项和追问清单分开展示。[查看示例报告](https://github.com/BrainWu-xaiobu/BrainWu-xaiobu/blob/main/assets/report.png)<br>
-<sub>交互原型 · 尚未接入真实文件上传和 AI 分析</sub>
+> [查看全部仓库 →](https://github.com/BrainWu-xaiobu?tab=repositories)
 
-🎨 [**OCverse**](https://github.com/BrainWu-xaiobu/ocverse-web#readme) · 原创角色工作室<br>
-为同一个角色保存不同时期的立绘、服装参考和故事，约稿时挑出需要的内容分享给画师。<br>
-<sub>桌面版 · <a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/images/collection.jpg">界面预览</a></sub>
-
-🏋️ [**Apex**](https://github.com/BrainWu-xaiobu/apex) · 每日训练计划<br>
-根据训练基础和目标安排当天的动作。默认计划由日期和个人资料决定，刷新页面也能找回同一组动作。<br>
-<sub>已上线 · <a href="https://brainwu-xaiobu.github.io/apex/">在线体验</a> · 个人资料仅保存在当前浏览器</sub>
+<table>
+  <tr>
+    <th align="left" width="20%">项目</th>
+    <th align="left" width="56%">做什么</th>
+    <th align="center" width="15%">最近更新</th>
+    <th align="center" width="9%">Star</th>
+  </tr>
+  <tr><td colspan="4"><b>🔎 AI 应用 · 企业尽调</b></td></tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench#readme"><b>BOKI AI</b></a><br><sub>交互原型</sub></td>
+    <td>帮助融资顾问在访谈前核对企业资料，整理待核实事项和追问清单。暂未接入文件上传和 AI 分析。 <a href="https://github.com/BrainWu-xaiobu/BrainWu-xaiobu/blob/main/assets/report.png">示例报告 →</a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/boki_ai_workbench?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="BOKI AI 最近更新"></a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/boki_ai_workbench"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/boki_ai_workbench?style=flat-square&amp;label=%E2%98%85" alt="BOKI AI Star 数"></a></td>
+  </tr>
+  <tr><td colspan="4"><b>🛠️ 独立产品 · 创作与生活</b></td></tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/ocverse-web#readme"><b>OCverse</b></a><br><sub>桌面版</sub></td>
+    <td>为原创角色整理不同时期的立绘、服装参考和故事。约稿时，可以挑出需要的内容分享给画师。 <a href="https://github.com/BrainWu-xaiobu/ocverse-web/blob/main/docs/images/collection.jpg">界面预览 →</a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/ocverse-web/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/ocverse-web?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="OCverse 最近更新"></a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/ocverse-web"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/ocverse-web?style=flat-square&amp;label=%E2%98%85" alt="OCverse Star 数"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/BrainWu-xaiobu/apex#readme"><b>Apex</b></a><br><sub>已上线</sub></td>
+    <td>根据训练基础和目标编排每日训练。当天刷新页面也能找回默认计划，个人资料只保存在本机浏览器。 <a href="https://brainwu-xaiobu.github.io/apex/">在线体验 →</a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/apex/commits/main/"><img src="https://img.shields.io/github/last-commit/BrainWu-xaiobu/apex?style=flat-square&amp;label=%E6%9B%B4%E6%96%B0" alt="Apex 最近更新"></a></td>
+    <td align="center"><a href="https://github.com/BrainWu-xaiobu/apex"><img src="https://img.shields.io/github/stars/BrainWu-xaiobu/apex?style=flat-square&amp;label=%E2%98%85" alt="Apex Star 数"></a></td>
+  </tr>
+</table>
 
 ---
 
@@ -31,7 +49,16 @@
 
 ## 🧩 Skills
 
-我会公开自己编写的 Agent Skills，附上使用方法和输入输出示例。
+**🧰 常用工具**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-527A24?style=flat-square&logo=vitest&logoColor=white)
+![GitHub CLI](https://img.shields.io/badge/GitHub%20CLI-24292F?style=flat-square&logo=github&logoColor=white)
+
+**Agent Skills** · 我会在这里分享自己编写的 Skills，附上使用方法和输入输出示例。
 
 ## 🎬 Videos
 
