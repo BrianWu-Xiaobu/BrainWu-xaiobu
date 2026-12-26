@@ -1,5 +1,7 @@
 # Hi, I'm Brian（小布） 👋
 
+[![点击访问 Brian（小布）的个人网站，查看项目和文章](./assets/personal-website.webp)](https://brianwu-xiaobu.github.io/personal-website/)
+
 ## ⭐ Featured projects
 
 从用户需求出发，结合交互设计与工程实践打造的产品和工具。
